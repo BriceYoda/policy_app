@@ -1,0 +1,81 @@
+POLITIQUE DE CONFIDENTIALITÉ – VuBox
+
+Dernière mise à jour : 08 mars 2026
+
+
+1. INTRODUCTION
+
+La présente politique de confidentialité décrit la manière dont l’application mobile [Nom de l’application] respecte la vie privée de ses utilisateurs.
+
+L’application a été conçue selon le principe de protection de la vie privée par défaut.
+Aucune donnée personnelle n’est collectée, stockée ou traitée.
+
+
+2. COLLECTE DES DONNÉES PERSONNELLES
+
+L’application VuBox ne collecte aucune donnée personnelle.
+
+Cela inclut notamment, sans s’y limiter :
+- Nom et prénom
+- Adresse e-mail
+- Numéro de téléphone
+- Adresse IP
+- Données de localisation
+- Identifiants publicitaires
+- Données d’utilisation ou statistiques
+- Cookies ou technologies de suivi
+
+
+3. UTILISATION DES DONNÉES
+
+Aucune donnée personnelle n’étant collectée :
+- aucune donnée n’est utilisée
+- aucune donnée n’est analysée
+- aucune donnée n’est stockée
+- aucune donnée n’est partagée
+
+
+4. PARTAGE DES DONNÉES
+
+L’application :
+- ne partage aucune donnée avec des tiers
+- n’intègre aucun service d’analyse (analytics)
+- n’utilise aucune régie publicitaire
+- n’emploie aucun SDK de suivi ou de profilage
+
+
+5. SERVEURS ET TRANSFERTS DE DONNÉES
+
+L’application ne communique avec aucun serveur distant.
+Aucun transfert de données n’est effectué, que ce soit en France ou à l’étranger.
+
+
+6. SÉCURITÉ
+
+Aucune donnée personnelle n’étant collectée ou stockée, aucun risque de fuite de données personnelles n’est associé à l’utilisation de l’application.
+
+
+7. DROITS DES UTILISATEURS
+
+Conformément au Règlement Général sur la Protection des Données (RGPD),
+les droits d’accès, de rectification, d’opposition, de portabilité et de suppression
+ne s’appliquent pas, car aucune donnée personnelle n’est traitée.
+
+
+8. UTILISATION PAR DES ENFANTS
+
+L’application ne collectant aucune donnée personnelle, elle peut être utilisée par des personnes de tout âge, y compris des enfants, sans risque pour la vie privée.
+
+
+9. MODIFICATIONS DE LA POLITIQUE
+
+Cette politique de confidentialité pourra être mise à jour si le fonctionnement de l’application évolue.
+Toute modification sera publiée dans ce document.
+
+
+10. CONTACT
+
+Pour toute question concernant cette politique de confidentialité :
+
+Email : bricepub@gmail.com
+Développeur / Éditeur : Brice
