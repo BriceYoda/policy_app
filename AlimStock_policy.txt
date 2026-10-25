@@ -1,0 +1,97 @@
+POLITIQUE DE CONFIDENTIALITÉ — AlimStock / StockSurvie
+
+Dernière mise à jour : 25 octobre 2026
+Application Android : fr.bricebee.stocksurvie
+Éditeur : Brice (Brice Yoda Dev)
+Contact : bricepub@gmail.com
+
+1. OBJET
+
+AlimStock, également appelée StockSurvie, permet de gérer un stock alimentaire
+personnel. Son utilisation ne nécessite aucun compte. L'éditeur n'exploite pas
+de serveur destiné à recevoir votre stock.
+
+2. DONNÉES CONSERVÉES SUR L'APPAREIL
+
+L'application conserve localement les informations nécessaires à son
+fonctionnement : produits, quantités, dates, catégories, paramètres du foyer,
+historique des opérations et identifiants techniques locaux utilisés pour la
+synchronisation. Ces identifiants ne sont pas des identifiants publicitaires.
+Ces informations servent à afficher et mettre à jour votre stock et ses calculs.
+
+L'application n'intègre pas de publicité, de service d'analyse d'audience ni de
+SDK de suivi publicitaire. Elle ne demande pas votre nom, votre adresse e-mail,
+vos contacts ou votre localisation.
+
+3. APPAREIL PHOTO ET RECONNAISSANCE DE TEXTE
+
+Avec votre autorisation, l'appareil photo sert à scanner les codes-barres et à
+photographier une date ou une étiquette pour en reconnaître le texte.
+La reconnaissance de texte est effectuée sur l'appareil. L'application n'envoie
+pas les photos à l'éditeur ou à Open Food Facts. Les photos de reconnaissance
+sont temporaires ; l'application tente de les supprimer après leur utilisation.
+Vous pouvez retirer l'autorisation d'accès à l'appareil photo dans les paramètres
+Android et utiliser la saisie manuelle.
+
+4. RECHERCHES AUPRÈS D'OPEN FOOD FACTS
+
+Lors d'une recherche de produit en ligne, l'application transmet à Open Food
+Facts le code-barres recherché ou les termes de recherche saisis, afin de
+récupérer des informations sur le produit. La connexion utilise HTTPS.
+Open Food Facts reçoit également les informations techniques nécessaires à la
+connexion, notamment votre adresse IP et un en-tête identifiant l'application.
+Le stock complet, les photos et les paramètres du foyer ne sont pas envoyés
+par l'application à ce service.
+
+Open Food Facts est un service tiers dont les pratiques de traitement et de
+conservation relèvent de sa propre politique :
+https://world.openfoodfacts.org/privacy
+
+5. EXPORT, RESTAURATION ET SYNCHRONISATION FACULTATIVE
+
+Vous pouvez exporter votre stock dans un fichier, le restaurer et choisir un
+dossier pour les fichiers de synchronisation. Ces fichiers peuvent contenir
+les données de votre stock et les informations techniques nécessaires à leur
+reprise ou à leur synchronisation.
+
+L'application accède aux fichiers ou dossiers que vous sélectionnez via les
+sélecteurs du système. Si vous choisissez un emplacement géré par un fournisseur
+cloud, un NAS ou un outil de synchronisation, les fichiers peuvent être transmis
+par ce fournisseur ou cet outil selon votre configuration et ses propres règles.
+L'éditeur ne reçoit pas ces fichiers. Les exports ne sont pas chiffrés par
+l'application : choisissez un emplacement et des destinataires de confiance.
+
+6. CONSERVATION ET SUPPRESSION
+
+Les données locales sont conservées pour vous permettre de retrouver votre
+stock. Vous pouvez les modifier dans l'application. Pour supprimer les données
+privées de l'application, utilisez l'effacement des données dans les paramètres
+Android ou désinstallez l'application.
+
+Les fichiers exportés, les dossiers de synchronisation et leurs éventuelles
+copies ou sauvegardes sont indépendants des données privées de l'application.
+Ils doivent être supprimés séparément dans les emplacements ou services choisis.
+Les éventuelles sauvegardes du système dépendent de vos paramètres Android.
+
+7. SÉCURITÉ ET CHOIX DE L'UTILISATEUR
+
+Les données privées de l'application bénéficient des protections fournies par
+Android. Aucune mesure ne garantit une sécurité absolue. Protégez votre appareil
+et les emplacements contenant vos exports et fichiers de synchronisation.
+Vous pouvez utiliser la saisie manuelle sans effectuer de recherche en ligne.
+
+8. CONTACT ET DEMANDES RELATIVES AUX DONNÉES
+
+Pour toute question ou demande relative à cette politique, contactez :
+bricepub@gmail.com
+
+L'éditeur ne dispose pas d'un accès distant à votre stock et ne peut donc pas
+le consulter, le rectifier ou le supprimer à votre place. Si vous écrivez à
+l'adresse de contact, votre adresse e-mail et le contenu de votre message
+servent à traiter votre demande, via les services de messagerie concernés.
+N'envoyez pas votre stock ou de données privées sans nécessité.
+
+9. ÉVOLUTION DE LA POLITIQUE
+
+Cette politique sera mise à jour si le fonctionnement de l'application évolue.
+La date de mise à jour est indiquée en tête du document.
